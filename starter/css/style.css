@@ -168,19 +168,16 @@ main {
   background-color: #1d4ed8;
 }
 
+/* Responsive cho màn hình có chiều rộng từ 768px trở lên */
 @media (min-width: 768px) {
   .site-header {
     padding: 12px 32px;
   }
-}
-
-@media (min-width: 768px) {
+  
   main {
     padding: 24px 32px;
   }
-}
-
-@media (min-width: 768px) {
+  
   .product-card {
     flex-basis: 40%;
   }
